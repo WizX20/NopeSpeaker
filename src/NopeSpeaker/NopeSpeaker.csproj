@@ -15,8 +15,8 @@
     <EnableMsixTooling>true</EnableMsixTooling>
   </PropertyGroup>
   <ItemGroup>
-    <PackageReference Include="CommunityToolkit.WinUI.Controls.SettingsControls" Version="8.2.251219" />
-    <PackageReference Include="Microsoft.WindowsAppSDK" Version="1.8.260921001" />
+    <PackageReference Include="CommunityToolkit.WinUI.Controls.SettingsControls" Version="8.3.261208" />
+    <PackageReference Include="Microsoft.WindowsAppSDK" Version="2.7.2" />
   </ItemGroup>
   <!-- The Windows App SDK metapackage (the toolkit needs it) also brings the AI and ML runtimes:
        onnxruntime, DirectML and Microsoft.Windows.AI.*, ~45 MB in a self-contained build the app
